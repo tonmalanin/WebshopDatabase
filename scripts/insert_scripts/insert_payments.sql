@@ -1,4 +1,4 @@
-INSERT INTO shop.payments (payment_id, order_id, amount, payment_date, payment_method, payment_status) VALUES
+INSERT INTO Shop.Payments (payment_id, order_id, amount, payment_date, payment_method, payment_status) VALUES
 (1, 1, 63970, '2025-03-01 10:35:00', 'Банковская карта', 'Оплачен'),
 (2, 2, 49990, '2025-03-02 12:50:00', 'Перевод на счёт', 'Оплачен'),
 (3, 3, 45990, '2025-03-03 14:15:00', 'Банковская карта', 'Оплачен'),

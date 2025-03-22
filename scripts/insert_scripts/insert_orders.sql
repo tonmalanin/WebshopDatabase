@@ -1,4 +1,4 @@
-INSERT INTO shop.orders (order_id, user_id, order_date, status, total_amount) VALUES
+INSERT INTO Shop.Orders (order_id, user_id, order_date, status, total_amount) VALUES
 (1, 1, '2025-03-01 10:30:00', 'В обработке', 63970),
 (2, 2, '2025-03-02 12:45:00', 'Доставлен', 84980),
 (3, 3, '2025-03-03 14:10:00', 'В пути', 45990),

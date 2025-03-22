@@ -1,4 +1,4 @@
-INSERT INTO shop.categories (category_id, category_name) VALUES
+INSERT INTO Shop.Categories (category_id, category_name) VALUES
 (1, 'Смартфоны'),
 (2, 'Ноутбуки'),
 (3, 'Планшеты'),

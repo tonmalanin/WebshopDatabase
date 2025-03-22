@@ -1,4 +1,4 @@
-INSERT INTO shop.users (user_id, first_name, last_name, email, phone_number, address) VALUES
+INSERT INTO Shop.Users (user_id, first_name, last_name, email, phone_number, address) VALUES
 (1, 'Иван', 'Иванов', 'ivan@example.com', '+79031234567', 'Москва, ул. Ленина, 10'),
 (2, 'Мария', 'Петрова', 'maria@example.com', '+79161234568', 'Санкт-Петербург, Невский пр., 20'),
 (3, 'Алексей', 'Сидоров', 'alexey@example.com', '+79261234569', 'Новосибирск, ул. Ленина, 15'),

@@ -1,4 +1,4 @@
-INSERT INTO shop.productprices (price_id, product_id, price, history_dttm) VALUES
+INSERT INTO Shop.ProductPrices (price_id, product_id, price, history_dttm) VALUES
 (1, 1, 35990, '2025-01-01'),
 (2, 1, 37990, '2025-02-02'),
 (3, 1, 39990, '2025-03-02'),

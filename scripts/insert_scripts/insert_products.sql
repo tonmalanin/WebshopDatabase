@@ -1,4 +1,4 @@
-INSERT INTO shop.products (product_id, name, description, price, stock, category_id) VALUES
+INSERT INTO Shop.Products (product_id, name, description, price, stock, category_id) VALUES
 (1, 'Смартфон', 'Современный смартфон с 128 ГБ памяти', 39990, 50, 1),
 (2, 'Ноутбук', 'Мощный ноутбук с процессором Intel i7', 79990, 30, 2),
 (3, 'Планшет', 'Компактный планшет для работы и развлечений', 24990, 40, 3),
