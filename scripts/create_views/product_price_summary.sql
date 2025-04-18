@@ -1,5 +1,5 @@
 -- Актуальные цены товаров с датой последнего изменения
-CREATE VIEW product_price_summary AS
+CREATE VIEW shop.product_price_summary AS
 SELECT
     p.product_id,
     p.name AS product_name,
